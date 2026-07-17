@@ -28,7 +28,7 @@ const GAMES = [
   { id:'scientists_quiz',name:'Great Scientists Quiz', component: ScientistsQuiz, category:'quiz', emoji:'🔬', color:'#8b5cf6', bg:'linear-gradient(135deg,#c4b5fd,#7c3aed)', desc:'Learn famous scientists, inventors and discoveries' },
   { id:'animal_babies_quiz', name:'Animal Babies Quiz', component: AnimalBabiesQuiz, category:'quiz', emoji:'🐾', color:'#22c55e', bg:'linear-gradient(135deg,#bbf7d0,#22c55e)', desc:'Learn baby animal names and test your knowledge' },
   { id:'number_series_quiz', name:'Number Series Quiz', component:NumberSeriesQuiz, category:'quiz', emoji:'🔢', color:'#14b8a6', bg:'linear-gradient(135deg,#99f6e4,#14b8a6)', desc:'Learn number patterns and solve series questions' },
-  {id: 'types_of_energy_quiz',name: 'Types of Energy Quiz',component:TypesOfEnergyTVQuiz, category:'Quiz',emoji: '⚡',color: '#22c55e',bg: 'linear-gradient(135deg,#bbf7d0,#22c55e)',desc: 'Explore light, heat, sound, electrical, mechanical, chemical, solar, wind, and hydro energy through fun quizzes'},
+  { id: 'types_of_energy_quiz',name: 'Types of Energy Quiz',component:TypesOfEnergyQuiz, category:'quiz',emoji: '⚡',color: '#22c55e',bg: 'linear-gradient(135deg,#bbf7d0,#22c55e)',desc: 'Explore light, heat, sound, electrical, mechanical, chemical, solar, wind, and hydro energy through fun quizzes'},
 ];
 
 

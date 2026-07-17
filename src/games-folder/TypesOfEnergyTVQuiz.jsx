@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import EnergyVideo from "../assets/types_of_energy.mp4";
+import EnergyVideo from "../assets/TypesOfEnergy.mp4";
 
 /* ==========================================================
                     QUIZ SETTINGS
